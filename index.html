@@ -1,0 +1,29 @@
+<!--
+To remind myself of how to link a CSS file to an HTML file, I asked Google AI "how to link a css file with an html file".
+To remind myself of the syntax and values used for table appearances, I asked Google AI "simple standard css style for table".
+When I got an error regarding my use of CSS, I copy/pasted the error into Google AI "Refused to apply style from 'http://127.0.0.1:5501/css/styles.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled."
+After I tried all of the troubleshooting options Google AI had suggested, except the ones about configuring server files (since I was afraid I'd mess things up as I've done before with things like that), I asked Google AI "I asked you about troubleshooting CSS, you said it might be an incorrect filepath, I checked and the filepath is correct, you said it could be browser caching, I restarted everything so i know it's not the cache, you said it could be outside root folder, I checked and it's not outside root folder. you said it could be incorrect startup, I opened the entire folder in vscode before selecting open with live server, you said there could be misspellings or syntax errors, I checked and there are none, you said there could be incorrect file types, I checked and there are none, I tried everything you suggested and nothing works, so now what"
+And, finally, to enable the use of the enter button to run the program, and not just clicking the button, I asked Google AI "in javascript how can I set a form field to trigger the same onclick event in the event the user presses enter"
+-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project 1 - Tax Calculator</title>
+    <script src="js/project1.js"></script>
+    <link rel="stylesheet" href="css/styles.css" type="text/css" />
+    <!-- I have no idea how to get the CSS to work because of the error below.  I tried all the fixes I could find, and that I felt comfortable enough to try.  It seems I'd have to dive into some pretty sensitive data to fix this problem.  So, instead, I'm gonna try inline css. -->
+    <!-- Refused to apply style from 'http://127.0.0.1:5501/css/styles.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. -->
+  </head>
+  <body>
+    <form id="taxCalcForm">
+      <label for="grossPay">Gross Pay</label>
+      <!-- For some reason, the pattern attribute still allows non-numeric input, but I left it here anyway. -->
+      <!-- But it's not allowed if I press enter, only if I click the button -->
+      <input type="text" id="grossPay" pattern="[0-9]+" required />
+      <button type="button" id="submit">Calculate Taxes</button>
+    </form>
+  </body>
+</html>
